@@ -1,0 +1,126 @@
+/* Reset CSS dasar dan Font */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Latar belakang abu-abu muda */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Memastikan konten utama berada di tengah */
+}
+
+/* --- Navbar (Header) Styling --- */
+.navbar {
+    width: 100%;
+    max-width: 800px; /* Batasan lebar agar mirip contoh */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    box-sizing: border-box; /* Agar padding tidak menambah lebar */
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.2em;
+    color: #000;
+    padding-left: 20px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding-right: 20px;
+}
+
+.navbar nav a:hover {
+    color: #000;
+}
+
+/* --- Main Profile Styling --- */
+.profile-container {
+    width: 100%;
+    max-width: 500px; /* Batasan lebar utama untuk tampilan mobile/bio link */
+    padding: 0 20px;
+    text-align: center;
+}
+
+.main-title {
+    font-size: 3em;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1em;
+    font-weight: 400;
+    color: #666;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+/* Placeholder Gambar Profil (Siluet) */
+.profile-image-placeholder {
+    width: 150px;
+    height: 150px;
+    background-color: #333;
+    -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="%23FFFFFF" d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/></svg>') no-repeat center;
+    mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="%23FFFFFF" d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/></svg>') no-repeat center;
+    mask-size: contain;
+    -webkit-mask-size: contain;
+    margin: 0 auto 50px auto;
+    border-radius: 50%; /* Untuk memastikan mask siluet tidak terpotong */
+}
+
+/* --- Social Media Styling --- */
+.social-media {
+    margin-top: 40px;
+    text-align: left; /* Mengikuti contoh gambar */
+}
+
+.social-media h2 {
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Jarak antara tombol */
+}
+
+.social-button {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Untuk ikon dan teks di kiri */
+    background-color: #fff; /* Latar belakang tombol putih */
+    color: #333;
+    text-decoration: none;
+    padding: 15px 20px;
+    border-radius: 10px; /* Sudut tombol melengkung */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Bayangan tipis */
+    font-weight: 500;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.social-button i {
+    font-size: 1.2em;
+    margin-right: 15px;
+    /* Warna ikon media sosial (opsional, untuk sentuhan akhir) */
+    /* .fa-instagram { color: #E4405F; } */
+    /* .fa-tiktok { color: #000; } */
+    /* .fa-youtube { color: #FF0000; } */
+}
+
+.social-button:hover {
+    background-color: #eee;
+    transform: translateY(-2px);
+}
